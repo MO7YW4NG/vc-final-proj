@@ -1,0 +1,13 @@
+parameters: intra 31.00 M, inter 20.41 M
+TestSeq1 q0:    4583.16 kbps  Y-PSNR 34.8567 dB (unrounded 34.8738)  (U 37.15 V 41.89 RGB 33.33)  enc 638 ms dec 524 ms  160s
+TestSeq1 q1:    7542.46 kbps  Y-PSNR 35.8071 dB (unrounded 35.8285)  (U 37.68 V 42.38 RGB 34.19)  enc 638 ms dec 525 ms  159s
+TestSeq1 q2:   11251.82 kbps  Y-PSNR 36.5592 dB (unrounded 36.5846)  (U 38.20 V 42.84 RGB 34.93)  enc 634 ms dec 522 ms  159s
+TestSeq1 q3:   17197.78 kbps  Y-PSNR 37.2149 dB (unrounded 37.2445)  (U 38.53 V 43.11 RGB 35.59)  enc 636 ms dec 523 ms  159s
+TestSeq2 q0:   12698.92 kbps  Y-PSNR 31.0382 dB (unrounded 31.0454)  (U 39.38 V 40.00 RGB 30.44)  enc 648 ms dec 535 ms  162s
+TestSeq2 q1:   17717.92 kbps  Y-PSNR 31.9672 dB (unrounded 31.9761)  (U 39.80 V 40.27 RGB 31.33)  enc 643 ms dec 530 ms  161s
+TestSeq2 q2:   25060.97 kbps  Y-PSNR 32.8336 dB (unrounded 32.8445)  (U 40.09 V 40.46 RGB 32.15)  enc 659 ms dec 546 ms  166s
+TestSeq2 q3:   34657.33 kbps  Y-PSNR 33.5010 dB (unrounded 33.5138)  (U 40.14 V 40.53 RGB 32.76)  enc 656 ms dec 543 ms  165s
+TestSeq3 q0:    1374.60 kbps  Y-PSNR 40.6346 dB (unrounded 40.6999)  (U 45.25 V 46.60 RGB 39.10)  enc 661 ms dec 545 ms  165s
+TestSeq3 q1:    2072.08 kbps  Y-PSNR 41.7686 dB (unrounded 41.8533)  (U 46.06 V 47.48 RGB 40.17)  enc 645 ms dec 530 ms  162s
+TestSeq3 q2:    3620.52 kbps  Y-PSNR 42.8408 dB (unrounded 42.9500)  (U 46.84 V 48.24 RGB 41.19)  enc 665 ms dec 547 ms  166s
+TestSeq3 q3:    6089.79 kbps  Y-PSNR 43.5768 dB (unrounded 43.7068)  (U 47.45 V 48.65 RGB 41.90)  enc 658 ms dec 540 ms  164s

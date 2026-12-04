@@ -1,0 +1,7 @@
+sequence,comparison,bd_rate_percent,bd_psnr_db,psnr_overlap_lo_db,psnr_overlap_hi_db,overlap_frac_of_anchor_range,overlap_frac_of_ehvc_range,bd_rate_percent_8bit_output_psnr
+TestSeq1,EHVC vs. HEVC,105.5569,-1.1533,34.6888,37.1857,0.3192,1.0000,108.5299
+TestSeq1,EHVC vs. VVC,256.8092,-1.9626,34.6888,37.1857,0.3434,1.0000,261.5805
+TestSeq2,EHVC vs. HEVC,5.0251,-0.3024,29.9672,33.0209,0.2725,1.0000,5.2260
+TestSeq2,EHVC vs. VVC,25.0822,-1.0336,29.9672,33.0209,0.2730,1.0000,25.3245
+TestSeq3,EHVC vs. HEVC,-26.3316,0.7032,40.2456,42.5039,0.2921,0.7794,-23.7552
+TestSeq3,EHVC vs. VVC,5.3198,-0.1447,40.2456,42.7887,0.3540,0.8777,9.3523

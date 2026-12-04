@@ -1,0 +1,5 @@
+parameters: intra 31.00 M, inter 20.41 M
+TestSeq3 q0:     508.75 kbps  Y-PSNR 39.7606 dB (unrounded 39.8150)  (U 45.64 V 47.34 RGB 38.64)  enc 679 ms dec 560 ms  173s
+TestSeq3 q1:     676.03 kbps  Y-PSNR 40.6469 dB (unrounded 40.7132)  (U 46.11 V 47.83 RGB 39.44)  enc 676 ms dec 558 ms  171s
+TestSeq3 q2:    1048.49 kbps  Y-PSNR 41.6827 dB (unrounded 41.7666)  (U 46.68 V 48.41 RGB 40.38)  enc 708 ms dec 588 ms  179s
+TestSeq3 q3:    1835.68 kbps  Y-PSNR 42.6344 dB (unrounded 42.7386)  (U 47.23 V 48.96 RGB 41.24)  enc 675 ms dec 557 ms  170s
